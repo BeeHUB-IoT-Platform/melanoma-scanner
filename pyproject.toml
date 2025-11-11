@@ -1,0 +1,47 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "melanoma-scanner"
+version = "0.1.0"
+description = "Open-source 3D melanoma scanner: dataset fetch, training, 2D inference, and 3D Meshroom-based lesion mapping."
+readme = "README.md"
+authors = [{name="Open Source Community", email="example@example.com"}]
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["melanoma", "dermatology", "photogrammetry", "meshroom", "alicevision", "deep learning", "computer vision"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+
+dependencies = [
+  "torch>=2.1.0",
+  "torchvision>=0.16.0",
+  "timm>=0.9.8",
+  "albumentations>=1.3.1",
+  "opencv-python>=4.8.0.76",
+  "numpy>=1.24.3",
+  "pandas>=2.0.3",
+  "scikit-learn>=1.3.0",
+  "Pillow>=10.0.0",
+  "matplotlib>=3.8.0",
+  "rich>=13.6.0",
+  "click>=8.1.7",
+  "requests>=2.31.0",
+  "tenacity>=8.2.2",
+  "ultralytics>=8.2.0",
+  "open3d>=0.17.0",
+  "trimesh>=4.0.8",
+  "meshio>=5.3.4",
+  "pygltflib>=1.16.2",
+  "pyyaml>=6.0.1",
+  "scipy>=1.11.3"
+]
+
+[project.scripts]
+melanoma-scanner = "melanoma_scanner.cli:main"
